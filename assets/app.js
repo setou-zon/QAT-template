@@ -576,7 +576,7 @@
   // ---------- Auteur ----------
   function auteur() {
     const cfg = window.QAT_CONFIG || {};
-    const liens = [['LinkedIn', cfg.linkedin], ['GitHub', cfg.github], ['CV', cfg.cv], ['E-mail', cfg.email ? 'mailto:' + cfg.email : '']]
+    const liens = [['LinkedIn', cfg.linkedin], ['CV', cfg.cv], ['E-mail', cfg.email ? 'mailto:' + cfg.email : '']]
       .filter(([, url]) => url && /^(https?:|mailto:)/.test(url));
     const aNom = cfg.nom && cfg.nom !== 'Votre Nom';
     if (!aNom && !liens.length) return;
