@@ -79,7 +79,7 @@ git init
 git add .
 git commit -m "Maquette de tableau de bord QAT"
 git branch -M main
-git remote add origin https://github.com/VOTRE-COMPTE/qat-dashboard.git
+git remote add origin https://github.com/setou-zon/QAT-template.git
 git push -u origin main
 ```
 
