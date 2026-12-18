@@ -610,7 +610,13 @@
   };
   auteur();
   const INTEGRE = window.QAT_DONNEES; // version autonome en un seul fichier
-  const lireCsv = (f) => INTEGRE ? Promise.resolve(d3.csvParse(INTEGRE[f])) : d3.csv('data/' + f);
+  // Lecture CSV sans d3.csvParse, qui utilise new Function (bloqué par la politique de sécurité du site)
+  const versObjets = (texte) => {
+    const lignes = d3.csvParseRows(texte.replace(/^\ufeff/, ''));
+    const entetes = lignes.shift() || [];
+    return lignes.filter((l) => l.length > 1 || l[0]).map((l) => Object.fromEntries(entetes.map((h, i) => [h, l[i] ?? ''])));
+  };
+  const lireCsv = (f) => INTEGRE ? Promise.resolve(versObjets(INTEGRE[f])) : d3.text('data/' + f).then(versObjets);
   const lireJson = (f) => INTEGRE ? Promise.resolve(INTEGRE[f]) : d3.json('data/' + f);
   Promise.all([
     ...Object.entries(FICHIERS).map(([k, f]) => lireCsv(f).then((rows) => [k, rows])),
