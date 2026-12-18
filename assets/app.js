@@ -582,7 +582,12 @@
     if (!aNom && !liens.length) return;
     const role = (I.lang === 'en' && cfg.role_en) ? cfg.role_en : (cfg.role || '');
     const ligne = document.getElementById('auteur-ligne');
-    ligne.textContent = L('Proposition de ', 'Proposal by ') + (aNom ? cfg.nom : '') + (role ? (aNom ? ', ' : '') + role : '');
+    ligne.textContent = L(aNom && /^[aeiouyhàâéèêîôû]/i.test(cfg.nom) ? 'Proposition d\'' : 'Proposition de ', 'Proposal by ') + (aNom ? cfg.nom : '') + (role ? (aNom ? ', ' : '') + role : '');
+    if (cfg.linkedin && /^https:/.test(cfg.linkedin)) {
+      const a = document.createElement('a'); a.href = cfg.linkedin; a.target = '_blank'; a.rel = 'noopener';
+      a.className = 'lien-linkedin'; a.textContent = L('Voir mon profil LinkedIn', 'See my LinkedIn profile');
+      ligne.append('. ', a);
+    }
     ligne.hidden = false;
     document.getElementById('auteur-nom').textContent = aNom ? cfg.nom : '';
     document.getElementById('auteur-role').textContent = role;

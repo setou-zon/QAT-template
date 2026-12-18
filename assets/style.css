@@ -351,3 +351,5 @@ button, input, select, textarea { font-family: var(--sans); }
   .page ~ .page { break-before: page; }
   body { background: #fff; }
 }
+
+.lien-linkedin { color: #117996; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }

@@ -115,7 +115,7 @@ Le script est déterministe (graine fixe) : il produit toujours les mêmes fichi
 
 ## Pour votre CV
 
-> **Maquette de tableau de bord QAT (projet personnel, 2026).** Conception d'un tableau de bord web bilingue (français/anglais) pour le Quantification Analytics Tool : carte interactive des 37 pays de la CHAI, outil de suivi du plan sur 90 jours (Kanban, commentaires, export), alertes consolidées pour tous les pays, analyse des écarts avec les fonctionnalités existantes de QAT, suivi de l'adoption de la plateforme et plan d'amélioration sur 90 jours. JavaScript, D3.js, Python, Cloudflare Pages. Démo : *votre-lien*, code : https://github.com/setou-zon/QAT-template
+> **Maquette de tableau de bord QAT (projet personnel, 2026).** Conception d'un tableau de bord web bilingue (français/anglais) pour le Quantification Analytics Tool : carte interactive des 37 pays de la CHAI, outil de suivi du plan sur 90 jours (Kanban, commentaires, export), alertes consolidées pour tous les pays, analyse des écarts avec les fonctionnalités existantes de QAT, suivi de l'adoption de la plateforme et plan d'amélioration sur 90 jours. JavaScript, D3.js, Python, Cloudflare Pages. Démo : https://qat-template.azongo08.workers.dev, code : https://github.com/setou-zon/QAT-template
 
 ---
 
