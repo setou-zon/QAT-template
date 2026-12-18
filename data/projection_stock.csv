@@ -1,0 +1,301 @@
+pays,produit,mois,mois_de_stock,min,max
+Kenya,AL 20/120 (6x4),2027-01-01,6.2,3,6
+Kenya,AL 20/120 (6x4),2027-02-01,5.1,3,6
+Kenya,AL 20/120 (6x4),2027-03-01,4.2,3,6
+Kenya,AL 20/120 (6x4),2027-04-01,6.2,3,6
+Kenya,AL 20/120 (6x4),2027-05-01,5.1,3,6
+Kenya,AL 20/120 (6x4),2027-06-01,4.1,3,6
+Kenya,AL 20/120 (6x4),2027-07-01,5.9,3,6
+Kenya,AL 20/120 (6x4),2027-08-01,4.9,3,6
+Kenya,AL 20/120 (6x4),2027-09-01,3.8,3,6
+Kenya,AL 20/120 (6x4),2027-10-01,5.3,3,6
+Kenya,AL 20/120 (6x4),2027-11-01,4.4,3,6
+Kenya,AL 20/120 (6x4),2027-12-01,5.8,3,6
+Kenya,TDR paludisme,2027-01-01,1.6,3,6
+Kenya,TDR paludisme,2027-02-01,0.5,3,6
+Kenya,TDR paludisme,2027-03-01,0.0,3,6
+Kenya,TDR paludisme,2027-04-01,0.0,3,6
+Kenya,TDR paludisme,2027-05-01,0.0,3,6
+Kenya,TDR paludisme,2027-06-01,4.0,3,6
+Kenya,TDR paludisme,2027-07-01,2.9,3,6
+Kenya,TDR paludisme,2027-08-01,1.9,3,6
+Kenya,TDR paludisme,2027-09-01,0.9,3,6
+Kenya,TDR paludisme,2027-10-01,0.0,3,6
+Kenya,TDR paludisme,2027-11-01,0.0,3,6
+Kenya,TDR paludisme,2027-12-01,0.0,3,6
+Kenya,SP+AQ (CPS),2027-01-01,5.7,3,6
+Kenya,SP+AQ (CPS),2027-02-01,4.6,3,6
+Kenya,SP+AQ (CPS),2027-03-01,3.7,3,6
+Kenya,SP+AQ (CPS),2027-04-01,5.0,3,6
+Kenya,SP+AQ (CPS),2027-05-01,4.1,3,6
+Kenya,SP+AQ (CPS),2027-06-01,6.2,3,6
+Kenya,SP+AQ (CPS),2027-07-01,5.2,3,6
+Kenya,SP+AQ (CPS),2027-08-01,4.1,3,6
+Kenya,SP+AQ (CPS),2027-09-01,6.1,3,6
+Kenya,SP+AQ (CPS),2027-10-01,5.1,3,6
+Kenya,SP+AQ (CPS),2027-11-01,4.0,3,6
+Kenya,SP+AQ (CPS),2027-12-01,5.4,3,6
+Kenya,Artésunate inj. 60 mg,2027-01-01,6.1,3,6
+Kenya,Artésunate inj. 60 mg,2027-02-01,5.2,3,6
+Kenya,Artésunate inj. 60 mg,2027-03-01,4.2,3,6
+Kenya,Artésunate inj. 60 mg,2027-04-01,5.7,3,6
+Kenya,Artésunate inj. 60 mg,2027-05-01,4.6,3,6
+Kenya,Artésunate inj. 60 mg,2027-06-01,6.2,3,6
+Kenya,Artésunate inj. 60 mg,2027-07-01,5.1,3,6
+Kenya,Artésunate inj. 60 mg,2027-08-01,4.1,3,6
+Kenya,Artésunate inj. 60 mg,2027-09-01,6.5,3,6
+Kenya,Artésunate inj. 60 mg,2027-10-01,5.3,3,6
+Kenya,Artésunate inj. 60 mg,2027-11-01,4.3,3,6
+Kenya,Artésunate inj. 60 mg,2027-12-01,6.4,3,6
+Kenya,MILDA,2027-01-01,6.5,3,6
+Kenya,MILDA,2027-02-01,5.5,3,6
+Kenya,MILDA,2027-03-01,4.5,3,6
+Kenya,MILDA,2027-04-01,6.2,3,6
+Kenya,MILDA,2027-05-01,5.2,3,6
+Kenya,MILDA,2027-06-01,4.2,3,6
+Kenya,MILDA,2027-07-01,6.2,3,6
+Kenya,MILDA,2027-08-01,5.1,3,6
+Kenya,MILDA,2027-09-01,4.2,3,6
+Kenya,MILDA,2027-10-01,6.2,3,6
+Kenya,MILDA,2027-11-01,5.2,3,6
+Kenya,MILDA,2027-12-01,4.1,3,6
+Rwanda,AL 20/120 (6x4),2027-01-01,3.9,3,6
+Rwanda,AL 20/120 (6x4),2027-02-01,5.3,3,6
+Rwanda,AL 20/120 (6x4),2027-03-01,4.4,3,6
+Rwanda,AL 20/120 (6x4),2027-04-01,5.9,3,6
+Rwanda,AL 20/120 (6x4),2027-05-01,5.0,3,6
+Rwanda,AL 20/120 (6x4),2027-06-01,3.8,3,6
+Rwanda,AL 20/120 (6x4),2027-07-01,5.8,3,6
+Rwanda,AL 20/120 (6x4),2027-08-01,4.9,3,6
+Rwanda,AL 20/120 (6x4),2027-09-01,3.9,3,6
+Rwanda,AL 20/120 (6x4),2027-10-01,5.8,3,6
+Rwanda,AL 20/120 (6x4),2027-11-01,4.8,3,6
+Rwanda,AL 20/120 (6x4),2027-12-01,3.9,3,6
+Rwanda,TDR paludisme,2027-01-01,4.3,3,6
+Rwanda,TDR paludisme,2027-02-01,6.3,3,6
+Rwanda,TDR paludisme,2027-03-01,5.4,3,6
+Rwanda,TDR paludisme,2027-04-01,4.5,3,6
+Rwanda,TDR paludisme,2027-05-01,5.9,3,6
+Rwanda,TDR paludisme,2027-06-01,4.8,3,6
+Rwanda,TDR paludisme,2027-07-01,3.7,3,6
+Rwanda,TDR paludisme,2027-08-01,5.2,3,6
+Rwanda,TDR paludisme,2027-09-01,4.0,3,6
+Rwanda,TDR paludisme,2027-10-01,5.6,3,6
+Rwanda,TDR paludisme,2027-11-01,4.5,3,6
+Rwanda,TDR paludisme,2027-12-01,6.4,3,6
+Rwanda,SP+AQ (CPS),2027-01-01,3.8,3,6
+Rwanda,SP+AQ (CPS),2027-02-01,5.3,3,6
+Rwanda,SP+AQ (CPS),2027-03-01,4.3,3,6
+Rwanda,SP+AQ (CPS),2027-04-01,6.2,3,6
+Rwanda,SP+AQ (CPS),2027-05-01,5.2,3,6
+Rwanda,SP+AQ (CPS),2027-06-01,4.3,3,6
+Rwanda,SP+AQ (CPS),2027-07-01,6.2,3,6
+Rwanda,SP+AQ (CPS),2027-08-01,5.3,3,6
+Rwanda,SP+AQ (CPS),2027-09-01,4.3,3,6
+Rwanda,SP+AQ (CPS),2027-10-01,5.7,3,6
+Rwanda,SP+AQ (CPS),2027-11-01,4.7,3,6
+Rwanda,SP+AQ (CPS),2027-12-01,3.7,3,6
+Rwanda,Artésunate inj. 60 mg,2027-01-01,6.4,3,6
+Rwanda,Artésunate inj. 60 mg,2027-02-01,5.3,3,6
+Rwanda,Artésunate inj. 60 mg,2027-03-01,4.3,3,6
+Rwanda,Artésunate inj. 60 mg,2027-04-01,5.6,3,6
+Rwanda,Artésunate inj. 60 mg,2027-05-01,4.7,3,6
+Rwanda,Artésunate inj. 60 mg,2027-06-01,3.7,3,6
+Rwanda,Artésunate inj. 60 mg,2027-07-01,6.3,3,6
+Rwanda,Artésunate inj. 60 mg,2027-08-01,5.2,3,6
+Rwanda,Artésunate inj. 60 mg,2027-09-01,4.3,3,6
+Rwanda,Artésunate inj. 60 mg,2027-10-01,5.8,3,6
+Rwanda,Artésunate inj. 60 mg,2027-11-01,4.9,3,6
+Rwanda,Artésunate inj. 60 mg,2027-12-01,4.0,3,6
+Rwanda,MILDA,2027-01-01,8.5,3,6
+Rwanda,MILDA,2027-02-01,7.4,3,6
+Rwanda,MILDA,2027-03-01,6.4,3,6
+Rwanda,MILDA,2027-04-01,5.5,3,6
+Rwanda,MILDA,2027-05-01,4.5,3,6
+Rwanda,MILDA,2027-06-01,3.5,3,6
+Rwanda,MILDA,2027-07-01,6.3,3,6
+Rwanda,MILDA,2027-08-01,5.4,3,6
+Rwanda,MILDA,2027-09-01,4.5,3,6
+Rwanda,MILDA,2027-10-01,3.5,3,6
+Rwanda,MILDA,2027-11-01,2.5,3,6
+Rwanda,MILDA,2027-12-01,1.6,3,6
+Sénégal,AL 20/120 (6x4),2027-01-01,2.5,3,6
+Sénégal,AL 20/120 (6x4),2027-02-01,1.5,3,6
+Sénégal,AL 20/120 (6x4),2027-03-01,0.6,3,6
+Sénégal,AL 20/120 (6x4),2027-04-01,2.7,3,6
+Sénégal,AL 20/120 (6x4),2027-05-01,1.8,3,6
+Sénégal,AL 20/120 (6x4),2027-06-01,0.7,3,6
+Sénégal,AL 20/120 (6x4),2027-07-01,0.0,3,6
+Sénégal,AL 20/120 (6x4),2027-08-01,0.0,3,6
+Sénégal,AL 20/120 (6x4),2027-09-01,2.1,3,6
+Sénégal,AL 20/120 (6x4),2027-10-01,1.1,3,6
+Sénégal,AL 20/120 (6x4),2027-11-01,0.2,3,6
+Sénégal,AL 20/120 (6x4),2027-12-01,0.0,3,6
+Sénégal,TDR paludisme,2027-01-01,6.2,3,6
+Sénégal,TDR paludisme,2027-02-01,5.1,3,6
+Sénégal,TDR paludisme,2027-03-01,4.1,3,6
+Sénégal,TDR paludisme,2027-04-01,5.7,3,6
+Sénégal,TDR paludisme,2027-05-01,4.8,3,6
+Sénégal,TDR paludisme,2027-06-01,3.8,3,6
+Sénégal,TDR paludisme,2027-07-01,5.4,3,6
+Sénégal,TDR paludisme,2027-08-01,4.3,3,6
+Sénégal,TDR paludisme,2027-09-01,6.2,3,6
+Sénégal,TDR paludisme,2027-10-01,5.1,3,6
+Sénégal,TDR paludisme,2027-11-01,3.9,3,6
+Sénégal,TDR paludisme,2027-12-01,5.9,3,6
+Sénégal,SP+AQ (CPS),2027-01-01,4.6,3,6
+Sénégal,SP+AQ (CPS),2027-02-01,4.2,3,6
+Sénégal,SP+AQ (CPS),2027-03-01,3.9,3,6
+Sénégal,SP+AQ (CPS),2027-04-01,3.5,3,6
+Sénégal,SP+AQ (CPS),2027-05-01,4.6,3,6
+Sénégal,SP+AQ (CPS),2027-06-01,2.5,3,6
+Sénégal,SP+AQ (CPS),2027-07-01,0.2,3,6
+Sénégal,SP+AQ (CPS),2027-08-01,0.0,3,6
+Sénégal,SP+AQ (CPS),2027-09-01,0.0,3,6
+Sénégal,SP+AQ (CPS),2027-10-01,3.6,3,6
+Sénégal,SP+AQ (CPS),2027-11-01,3.1,3,6
+Sénégal,SP+AQ (CPS),2027-12-01,2.9,3,6
+Sénégal,Artésunate inj. 60 mg,2027-01-01,3.8,3,6
+Sénégal,Artésunate inj. 60 mg,2027-02-01,5.9,3,6
+Sénégal,Artésunate inj. 60 mg,2027-03-01,5.0,3,6
+Sénégal,Artésunate inj. 60 mg,2027-04-01,3.9,3,6
+Sénégal,Artésunate inj. 60 mg,2027-05-01,5.9,3,6
+Sénégal,Artésunate inj. 60 mg,2027-06-01,5.0,3,6
+Sénégal,Artésunate inj. 60 mg,2027-07-01,4.1,3,6
+Sénégal,Artésunate inj. 60 mg,2027-08-01,5.6,3,6
+Sénégal,Artésunate inj. 60 mg,2027-09-01,4.5,3,6
+Sénégal,Artésunate inj. 60 mg,2027-10-01,6.1,3,6
+Sénégal,Artésunate inj. 60 mg,2027-11-01,5.2,3,6
+Sénégal,Artésunate inj. 60 mg,2027-12-01,4.3,3,6
+Sénégal,MILDA,2027-01-01,6.1,3,6
+Sénégal,MILDA,2027-02-01,5.1,3,6
+Sénégal,MILDA,2027-03-01,4.0,3,6
+Sénégal,MILDA,2027-04-01,5.4,3,6
+Sénégal,MILDA,2027-05-01,4.4,3,6
+Sénégal,MILDA,2027-06-01,6.2,3,6
+Sénégal,MILDA,2027-07-01,5.1,3,6
+Sénégal,MILDA,2027-08-01,4.2,3,6
+Sénégal,MILDA,2027-09-01,6.2,3,6
+Sénégal,MILDA,2027-10-01,5.3,3,6
+Sénégal,MILDA,2027-11-01,4.2,3,6
+Sénégal,MILDA,2027-12-01,5.7,3,6
+Ghana,AL 20/120 (6x4),2027-01-01,2.5,3,6
+Ghana,AL 20/120 (6x4),2027-02-01,1.6,3,6
+Ghana,AL 20/120 (6x4),2027-03-01,0.6,3,6
+Ghana,AL 20/120 (6x4),2027-04-01,2.7,3,6
+Ghana,AL 20/120 (6x4),2027-05-01,1.7,3,6
+Ghana,AL 20/120 (6x4),2027-06-01,0.8,3,6
+Ghana,AL 20/120 (6x4),2027-07-01,0.0,3,6
+Ghana,AL 20/120 (6x4),2027-08-01,0.0,3,6
+Ghana,AL 20/120 (6x4),2027-09-01,1.9,3,6
+Ghana,AL 20/120 (6x4),2027-10-01,0.9,3,6
+Ghana,AL 20/120 (6x4),2027-11-01,0.0,3,6
+Ghana,AL 20/120 (6x4),2027-12-01,0.0,3,6
+Ghana,TDR paludisme,2027-01-01,5.9,3,6
+Ghana,TDR paludisme,2027-02-01,4.7,3,6
+Ghana,TDR paludisme,2027-03-01,3.8,3,6
+Ghana,TDR paludisme,2027-04-01,6.4,3,6
+Ghana,TDR paludisme,2027-05-01,5.4,3,6
+Ghana,TDR paludisme,2027-06-01,4.6,3,6
+Ghana,TDR paludisme,2027-07-01,6.2,3,6
+Ghana,TDR paludisme,2027-08-01,5.1,3,6
+Ghana,TDR paludisme,2027-09-01,4.0,3,6
+Ghana,TDR paludisme,2027-10-01,6.0,3,6
+Ghana,TDR paludisme,2027-11-01,5.1,3,6
+Ghana,TDR paludisme,2027-12-01,4.1,3,6
+Ghana,SP+AQ (CPS),2027-01-01,4.1,3,6
+Ghana,SP+AQ (CPS),2027-02-01,6.5,3,6
+Ghana,SP+AQ (CPS),2027-03-01,5.5,3,6
+Ghana,SP+AQ (CPS),2027-04-01,4.5,3,6
+Ghana,SP+AQ (CPS),2027-05-01,6.2,3,6
+Ghana,SP+AQ (CPS),2027-06-01,5.2,3,6
+Ghana,SP+AQ (CPS),2027-07-01,4.2,3,6
+Ghana,SP+AQ (CPS),2027-08-01,6.2,3,6
+Ghana,SP+AQ (CPS),2027-09-01,5.1,3,6
+Ghana,SP+AQ (CPS),2027-10-01,4.0,3,6
+Ghana,SP+AQ (CPS),2027-11-01,5.3,3,6
+Ghana,SP+AQ (CPS),2027-12-01,4.3,3,6
+Ghana,Artésunate inj. 60 mg,2027-01-01,3.9,3,6
+Ghana,Artésunate inj. 60 mg,2027-02-01,6.0,3,6
+Ghana,Artésunate inj. 60 mg,2027-03-01,5.0,3,6
+Ghana,Artésunate inj. 60 mg,2027-04-01,4.1,3,6
+Ghana,Artésunate inj. 60 mg,2027-05-01,5.7,3,6
+Ghana,Artésunate inj. 60 mg,2027-06-01,4.7,3,6
+Ghana,Artésunate inj. 60 mg,2027-07-01,3.7,3,6
+Ghana,Artésunate inj. 60 mg,2027-08-01,5.7,3,6
+Ghana,Artésunate inj. 60 mg,2027-09-01,4.7,3,6
+Ghana,Artésunate inj. 60 mg,2027-10-01,3.6,3,6
+Ghana,Artésunate inj. 60 mg,2027-11-01,5.7,3,6
+Ghana,Artésunate inj. 60 mg,2027-12-01,4.8,3,6
+Ghana,MILDA,2027-01-01,4.2,3,6
+Ghana,MILDA,2027-02-01,6.2,3,6
+Ghana,MILDA,2027-03-01,5.1,3,6
+Ghana,MILDA,2027-04-01,4.1,3,6
+Ghana,MILDA,2027-05-01,5.5,3,6
+Ghana,MILDA,2027-06-01,4.5,3,6
+Ghana,MILDA,2027-07-01,6.4,3,6
+Ghana,MILDA,2027-08-01,5.5,3,6
+Ghana,MILDA,2027-09-01,4.6,3,6
+Ghana,MILDA,2027-10-01,6.2,3,6
+Ghana,MILDA,2027-11-01,5.2,3,6
+Ghana,MILDA,2027-12-01,4.2,3,6
+Ouganda,AL 20/120 (6x4),2027-01-01,2.3,3,6
+Ouganda,AL 20/120 (6x4),2027-02-01,1.3,3,6
+Ouganda,AL 20/120 (6x4),2027-03-01,0.4,3,6
+Ouganda,AL 20/120 (6x4),2027-04-01,2.2,3,6
+Ouganda,AL 20/120 (6x4),2027-05-01,1.3,3,6
+Ouganda,AL 20/120 (6x4),2027-06-01,0.2,3,6
+Ouganda,AL 20/120 (6x4),2027-07-01,0.0,3,6
+Ouganda,AL 20/120 (6x4),2027-08-01,0.0,3,6
+Ouganda,AL 20/120 (6x4),2027-09-01,2.1,3,6
+Ouganda,AL 20/120 (6x4),2027-10-01,1.2,3,6
+Ouganda,AL 20/120 (6x4),2027-11-01,0.2,3,6
+Ouganda,AL 20/120 (6x4),2027-12-01,0.0,3,6
+Ouganda,TDR paludisme,2027-01-01,6.4,3,6
+Ouganda,TDR paludisme,2027-02-01,5.3,3,6
+Ouganda,TDR paludisme,2027-03-01,4.3,3,6
+Ouganda,TDR paludisme,2027-04-01,5.8,3,6
+Ouganda,TDR paludisme,2027-05-01,4.7,3,6
+Ouganda,TDR paludisme,2027-06-01,3.7,3,6
+Ouganda,TDR paludisme,2027-07-01,5.2,3,6
+Ouganda,TDR paludisme,2027-08-01,4.1,3,6
+Ouganda,TDR paludisme,2027-09-01,5.7,3,6
+Ouganda,TDR paludisme,2027-10-01,4.8,3,6
+Ouganda,TDR paludisme,2027-11-01,3.7,3,6
+Ouganda,TDR paludisme,2027-12-01,5.1,3,6
+Ouganda,SP+AQ (CPS),2027-01-01,4.3,3,6
+Ouganda,SP+AQ (CPS),2027-02-01,6.3,3,6
+Ouganda,SP+AQ (CPS),2027-03-01,5.4,3,6
+Ouganda,SP+AQ (CPS),2027-04-01,4.5,3,6
+Ouganda,SP+AQ (CPS),2027-05-01,3.6,3,6
+Ouganda,SP+AQ (CPS),2027-06-01,6.1,3,6
+Ouganda,SP+AQ (CPS),2027-07-01,5.2,3,6
+Ouganda,SP+AQ (CPS),2027-08-01,4.3,3,6
+Ouganda,SP+AQ (CPS),2027-09-01,5.8,3,6
+Ouganda,SP+AQ (CPS),2027-10-01,4.7,3,6
+Ouganda,SP+AQ (CPS),2027-11-01,3.8,3,6
+Ouganda,SP+AQ (CPS),2027-12-01,5.2,3,6
+Ouganda,Artésunate inj. 60 mg,2027-01-01,1.5,3,6
+Ouganda,Artésunate inj. 60 mg,2027-02-01,0.3,3,6
+Ouganda,Artésunate inj. 60 mg,2027-03-01,0.0,3,6
+Ouganda,Artésunate inj. 60 mg,2027-04-01,0.0,3,6
+Ouganda,Artésunate inj. 60 mg,2027-05-01,0.0,3,6
+Ouganda,Artésunate inj. 60 mg,2027-06-01,3.9,3,6
+Ouganda,Artésunate inj. 60 mg,2027-07-01,2.8,3,6
+Ouganda,Artésunate inj. 60 mg,2027-08-01,1.7,3,6
+Ouganda,Artésunate inj. 60 mg,2027-09-01,0.8,3,6
+Ouganda,Artésunate inj. 60 mg,2027-10-01,0.0,3,6
+Ouganda,Artésunate inj. 60 mg,2027-11-01,0.0,3,6
+Ouganda,Artésunate inj. 60 mg,2027-12-01,0.0,3,6
+Ouganda,MILDA,2027-01-01,5.6,3,6
+Ouganda,MILDA,2027-02-01,4.8,3,6
+Ouganda,MILDA,2027-03-01,3.7,3,6
+Ouganda,MILDA,2027-04-01,5.6,3,6
+Ouganda,MILDA,2027-05-01,4.6,3,6
+Ouganda,MILDA,2027-06-01,3.6,3,6
+Ouganda,MILDA,2027-07-01,5.6,3,6
+Ouganda,MILDA,2027-08-01,4.6,3,6
+Ouganda,MILDA,2027-09-01,6.5,3,6
+Ouganda,MILDA,2027-10-01,5.6,3,6
+Ouganda,MILDA,2027-11-01,4.7,3,6
+Ouganda,MILDA,2027-12-01,6.1,3,6

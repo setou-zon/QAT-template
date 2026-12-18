@@ -1,0 +1,7 @@
+id_demande,titre,axe,pays_concernes,impact,effort,statut,base_qat
+DE-01,Résumé hebdomadaire des alertes par e-mail,Analyse,33,5,2,Proposée,Liste des problèmes QAT (API)
+DE-02,Connecteur DHIS2 standard et réutilisable,Intégration,21,5,5,Proposée,API et export JSON de QAT
+DE-03,Statistiques d'usage de la plateforme,Pérennité,37,4,2,Proposée,Comptes et versions des plans
+DE-04,Vue portefeuille CHAI multi-domaines,Analyse,37,4,3,Proposée,Rapports globaux et tableau de score
+DE-05,Base de connaissances bilingue issue des tickets,Formation,14,4,1,Proposée,Helpdesk QAT
+DE-06,Priorisation publique des demandes d'évolution,Pérennité,37,3,1,Proposée,Tickets de demandes d'évolution

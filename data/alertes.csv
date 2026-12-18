@@ -1,0 +1,58 @@
+id_alerte,pays,domaine,produit,type,criticite,detectee_le,statut,point_focal
+AL-001,Ghana,Paludisme,AL 20/120 (6x4),Sous le minimum,Haute,2026-11-02,Nouvelle,
+AL-002,Kenya,Paludisme,TDR paludisme,Rupture projetée,Critique,2026-12-04,Assignée,Équipe pays CHAI
+AL-003,Ouganda,Paludisme,AL 20/120 (6x4),Rupture projetée,Critique,2026-12-12,En cours,Équipe pays CHAI
+AL-004,Ouganda,Paludisme,Artésunate inj. 60 mg,Rupture projetée,Critique,2026-11-03,En cours,Équipe pays CHAI
+AL-005,Sénégal,Paludisme,AL 20/120 (6x4),Sous le minimum,Haute,2026-12-16,Assignée,Équipe pays CHAI
+AL-006,Sénégal,Paludisme,SP+AQ (CPS),Sous le minimum,Haute,2026-12-03,Résolue,Équipe pays CHAI
+AL-007,Kenya,Paludisme,TDR paludisme,Expédition en retard,Haute,2026-12-04,Résolue,Équipe pays CHAI
+AL-008,Ouganda,Paludisme,Artésunate inj. 60 mg,Expédition en retard,Haute,2026-11-05,En cours,Équipe pays CHAI
+AL-009,Kenya,Paludisme,SP+AQ (CPS),Expédition en retard,Haute,2026-11-11,Nouvelle,
+AL-010,Kenya,Paludisme,MILDA,Expédition en retard,Haute,2026-11-10,Assignée,Équipe pays CHAI
+AL-011,Angola,Planification familiale,Implant 2 tiges,Rupture projetée,Critique,2026-11-09,Résolue,Équipe pays CHAI
+AL-012,Angola,Laboratoire,Cartouches GeneXpert,Inventaire manquant (3 mois),Basse,2026-11-10,En cours,Équipe pays CHAI
+AL-013,Bénin,Paludisme,,Plan non téléversé,Moyenne,2026-11-10,En cours,Équipe pays CHAI
+AL-014,Bénin,Laboratoire,Cartouches GeneXpert,Consommation manquante (3 mois),Moyenne,2026-12-01,Nouvelle,
+AL-015,Bénin,Paludisme,AL 20/120 (6x4),Sous le minimum,Haute,2026-12-08,Nouvelle,
+AL-016,Burkina Faso,Paludisme,,Plan non téléversé,Moyenne,2026-12-11,Nouvelle,
+AL-017,Burkina Faso,Paludisme,SP+AQ (CPS),Consommation manquante (3 mois),Moyenne,2026-12-01,Assignée,Équipe pays CHAI
+AL-018,Cameroun,Laboratoire,Cartouches GeneXpert,Rupture projetée,Critique,2026-11-06,Assignée,Équipe pays CHAI
+AL-019,Côte d'Ivoire,Planification familiale,DMPA-SC,Rupture projetée,Critique,2026-12-15,Résolue,Équipe pays CHAI
+AL-020,Côte d'Ivoire,VIH,TLD 30 cp,Rupture projetée,Critique,2026-11-05,Assignée,Équipe pays CHAI
+AL-021,Côte d'Ivoire,Planification familiale,Implant 2 tiges,Plan non téléversé,Moyenne,2026-11-07,En cours,Équipe pays CHAI
+AL-022,Côte d'Ivoire,Paludisme,TDR paludisme,Expédition en retard,Haute,2026-12-01,Résolue,Équipe pays CHAI
+AL-023,RD Congo,Planification familiale,DMPA-SC,Sous le minimum,Haute,2026-12-07,Résolue,Équipe pays CHAI
+AL-024,Eswatini,Planification familiale,,Inventaire manquant (3 mois),Basse,2026-12-10,Nouvelle,
+AL-025,Eswatini,Planification familiale,Implant 2 tiges,Expédition en retard,Haute,2026-12-09,Assignée,Équipe pays CHAI
+AL-026,Éthiopie,Laboratoire,Cartouches GeneXpert,Sous le minimum,Haute,2026-12-13,Nouvelle,
+AL-027,Lesotho,Planification familiale,DMPA-SC,Expédition en retard,Haute,2026-11-10,Nouvelle,
+AL-028,Liberia,Paludisme,Artésunate inj. 60 mg,Rupture projetée,Critique,2026-12-01,En cours,Équipe pays CHAI
+AL-029,Liberia,Laboratoire,,Inventaire manquant (3 mois),Basse,2026-11-04,Assignée,Équipe pays CHAI
+AL-030,Malawi,VIH,TLD 30 cp,Rupture projetée,Critique,2026-11-08,En cours,Équipe pays CHAI
+AL-031,Mali,Laboratoire,Cartouches GeneXpert,Rupture projetée,Critique,2026-11-03,Assignée,Équipe pays CHAI
+AL-032,Mali,Planification familiale,Implant 2 tiges,Rupture projetée,Critique,2026-11-09,En cours,Équipe pays CHAI
+AL-033,Mali,VIH,TLD 30 cp,Sous le minimum,Haute,2026-12-07,En cours,Équipe pays CHAI
+AL-034,Nigeria,Planification familiale,DMPA-SC,Rupture projetée,Critique,2026-12-03,Résolue,Équipe pays CHAI
+AL-035,Nigeria,Laboratoire,Cartouches GeneXpert,Rupture projetée,Critique,2026-12-04,Assignée,Équipe pays CHAI
+AL-036,Sierra Leone,Laboratoire,Cartouches GeneXpert,Plan non téléversé,Moyenne,2026-12-10,Assignée,Équipe pays CHAI
+AL-037,Sierra Leone,VIH,TLD 30 cp,Sous le minimum,Haute,2026-12-11,Assignée,Équipe pays CHAI
+AL-038,Tanzanie,VIH,,Consommation manquante (3 mois),Moyenne,2026-12-12,Résolue,Équipe pays CHAI
+AL-039,Zambie,VIH,TLD 30 cp,Rupture projetée,Critique,2026-11-11,Résolue,Équipe pays CHAI
+AL-040,Cambodge,Planification familiale,DMPA-SC,Rupture projetée,Critique,2026-11-12,Assignée,Équipe pays CHAI
+AL-041,Cambodge,Paludisme,,Plan non téléversé,Moyenne,2026-12-14,Nouvelle,
+AL-042,Indonésie,Paludisme,Artésunate inj. 60 mg,Consommation manquante (3 mois),Moyenne,2026-12-12,Assignée,Équipe pays CHAI
+AL-043,Laos,Paludisme,SP+AQ (CPS),Rupture projetée,Critique,2026-12-02,Résolue,Équipe pays CHAI
+AL-044,Laos,Paludisme,SP+AQ (CPS),Rupture projetée,Critique,2026-11-05,En cours,Équipe pays CHAI
+AL-045,Laos,Paludisme,,Plan non téléversé,Moyenne,2026-12-09,Nouvelle,
+AL-046,Myanmar,VIH,TLD 30 cp,Rupture projetée,Critique,2026-12-07,Assignée,Équipe pays CHAI
+AL-047,Myanmar,VIH,Autotest VIH,Consommation manquante (3 mois),Moyenne,2026-11-06,Résolue,Équipe pays CHAI
+AL-048,Myanmar,Laboratoire,Cartouches GeneXpert,Inventaire manquant (3 mois),Basse,2026-12-10,Assignée,Équipe pays CHAI
+AL-049,Viêt Nam,VIH,TLD 30 cp,Rupture projetée,Critique,2026-11-09,Assignée,Équipe pays CHAI
+AL-050,Viêt Nam,Paludisme,,Plan non téléversé,Moyenne,2026-11-12,En cours,Équipe pays CHAI
+AL-051,Viêt Nam,Paludisme,TDR paludisme,Plan non téléversé,Moyenne,2026-12-05,Assignée,Équipe pays CHAI
+AL-052,Viêt Nam,Laboratoire,Cartouches GeneXpert,Sous le minimum,Haute,2026-12-01,Nouvelle,
+AL-053,République dominicaine,Paludisme,,Plan non téléversé,Moyenne,2026-11-12,Assignée,Équipe pays CHAI
+AL-054,Guatemala,Paludisme,,Plan non téléversé,Moyenne,2026-12-15,Assignée,Équipe pays CHAI
+AL-055,Haïti,Planification familiale,Implant 2 tiges,Sous le minimum,Haute,2026-11-12,Nouvelle,
+AL-056,Honduras,VIH,Autotest VIH,Inventaire manquant (3 mois),Basse,2026-12-04,Nouvelle,
+AL-057,Honduras,Paludisme,SP+AQ (CPS),Inventaire manquant (3 mois),Basse,2026-12-06,Assignée,Équipe pays CHAI

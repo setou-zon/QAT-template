@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-en="QAT dashboard for CHAI (mock-up)">Tableau de bord QAT pour la CHAI (maquette)</title>
+  <meta name="description" content="Maquette d'un tableau de bord QAT (Quantification Analytics Tool) pour la CHAI : 37 pays, alertes consolidées, utilisation de la plateforme et suivi du plan d'amélioration. Indicateurs fictifs." data-en-content="Mock-up of a QAT (Quantification Analytics Tool) dashboard for CHAI: 37 countries, consolidated alerts, platform use and improvement plan tracking. Synthetic indicators.">
+  <meta property="og:title" content="QAT dashboard for CHAI (mock-up) | Tableau de bord QAT pour la CHAI (maquette)">
+  <meta property="og:description" content="37 CHAI countries, consolidated alerts, QAT platform use and a 90-day improvement plan. Synthetic data. | 37 pays de la CHAI, alertes consolidées, utilisation de QAT et plan sur 90 jours. Données fictives.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#003E77">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23003E77'/%3E%3Cpath d='M7 22l5-6 4 3 8-9' stroke='%23F5B718' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="bandeau-haut">
+  <div class="bandeau-int">
+    <span class="marque">QAT | CHAI</span>
+    <div class="bandeau-actions">
+      <button class="btn-donnees" id="btn-donnees" type="button"><span data-en="Download the data">Télécharger les données</span></button>
+      <div class="langues" role="group" aria-label="Langue / Language">
+        <button class="btn-langue" type="button" data-langue="fr" aria-pressed="true" lang="fr">FR</button>
+        <button class="btn-langue" type="button" data-langue="en" aria-pressed="false" lang="en">EN</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main class="qat">
+  <header class="entete">
+    <div>
+      <h1 class="titre" data-en="QAT dashboard for CHAI">Tableau de bord QAT pour la CHAI</h1>
+      <p class="sous-titre"><span data-en="Quantification Analytics Tool, demo mock-up with">Quantification Analytics Tool, maquette de démonstration avec des</span> <span class="fictif" data-en="synthetic indicators">indicateurs fictifs</span></p>
+      <p class="objectif" data-en="Purpose of this mock-up: to show that I can connect to the QAT API and build a platform that makes QAT data easier to use and analyse, shaped around the needs of CHAI teams.">Objectif de cette maquette : montrer ma capacité à me connecter à l'API de QAT et à construire une plateforme qui facilite l'utilisation et l'analyse des données de QAT, en fonction des besoins des équipes de la CHAI.</p>
+      <p class="auteur" id="auteur-ligne" hidden></p>
+    </div>
+    <nav class="onglets" role="tablist" aria-label="Sections" data-en-aria-label="Dashboard sections">
+      <button class="onglet" role="tab" data-onglet="carte" aria-selected="true" data-en="Countries">Pays</button>
+      <button class="onglet" role="tab" data-onglet="alertes" aria-selected="false" data-en="Alerts">Alertes</button>
+      <button class="onglet" role="tab" data-onglet="plateforme" aria-selected="false" data-en="Platform">Plateforme</button>
+      <button class="onglet" role="tab" data-onglet="plan" aria-selected="false" data-en="90-day plan">Plan 90 jours</button>
+      <button class="onglet" role="tab" data-onglet="ecarts" aria-selected="false" data-en="QAT vs proposals">QAT et propositions</button>
+    </nav>
+  </header>
+
+  <!-- ===================== PAYS ===================== -->
+  <section class="page" id="carte" role="tabpanel">
+    <div class="grille-haut">
+      <div class="carte bloc-nom">
+        <div class="nom-label" data-en="CHAI COUNTRIES">PAYS DE LA CHAI</div>
+        <div class="nom-valeur" data-k="monde.pays">-</div>
+        <div class="nom-sous" data-en="Africa, Asia Pacific, Latin America and the Caribbean">Afrique, Asie-Pacifique, Amérique latine et Caraïbes</div>
+      </div>
+
+      <div class="carte compare">
+        <div class="carte-titre" data-en="Active QAT users">Utilisateurs actifs de QAT</div>
+        <div class="compare-corps">
+          <div class="compare-valeurs">
+            <div><span class="cv-val" data-k="monde.users_juin">-</span><div class="cv-l" data-en="June 2026">Juin 2026</div></div>
+            <div><span class="cv-val" data-k="monde.utilisateurs">-</span><div class="cv-l" data-en="December 2026">Décembre 2026</div></div>
+          </div>
+          <div class="delta" data-delta="monde.users_delta" data-bon="haut"><span class="delta-fleche"></span><span class="delta-val">-</span></div>
+        </div>
+      </div>
+
+      <div class="carte compare">
+        <div class="carte-titre" data-en="Supply plans up to date">Plans d'approvisionnement à jour</div>
+        <div class="compare-corps">
+          <div class="compare-valeurs">
+            <div><span class="cv-val" data-k="monde.plans_juin">-</span><span class="cv-u">%</span><div class="cv-l" data-en="June 2026">Juin 2026</div></div>
+            <div><span class="cv-val" data-k="monde.plans_dec">-</span><span class="cv-u">%</span><div class="cv-l" data-en="December 2026">Décembre 2026</div></div>
+          </div>
+          <div class="grand-pct"><span data-k="monde.plans_dec">-</span><small>%</small></div>
+        </div>
+      </div>
+
+      <div class="carte visages" id="visages-pays"></div>
+
+      <div class="carte">
+        <div class="carte-titre" data-en="Working language of countries">Langue de travail des pays</div>
+        <div class="donut" id="donut-langues"></div>
+      </div>
+      <div class="carte">
+        <div class="carte-titre" data-en="Plans up to date (country average)">Plans à jour (moyenne des pays)</div>
+        <div class="jauge" id="jauge-plans"></div>
+      </div>
+      <div class="carte">
+        <div class="carte-titre" data-en="Forecast error (average)">Erreur de prévision (moyenne)</div>
+        <div class="jauge" id="jauge-erreur"></div>
+      </div>
+    </div>
+
+    <div class="grille-carte">
+      <section class="carte">
+        <div class="carte-entete">
+          <div class="carte-titre" data-en="Indicators by country">Carte des indicateurs par pays</div>
+          <div class="choix">
+            <select class="select" id="choix-indicateur" aria-label="Indicateur affiché" data-en-aria-label="Indicator shown">
+              <option value="statut_qat" data-en="QAT use">Usage de QAT</option>
+              <option value="utilisateurs_actifs" data-en="Active users">Utilisateurs actifs</option>
+              <option value="plans_a_jour_pct" data-en="Plans up to date (%)">Plans à jour (%)</option>
+              <option value="ruptures_projetees" data-en="Products with projected stockout">Produits en rupture projetée</option>
+              <option value="erreur_prevision_pct" data-en="Forecast error (%)">Erreur de prévision (%)</option>
+              <option value="delai_revue_jours" data-en="Review time (days)">Délai de revue (jours)</option>
+              <option value="integration" data-en="Integration with national system">Intégration au système national</option>
+              <option value="langue" data-en="Working language">Langue de travail</option>
+            </select>
+            <select class="select" id="choix-region" aria-label="Région" data-en-aria-label="Region">
+              <option value="" data-en="All regions">Toutes les régions</option>
+              <option value="Afrique" data-en="Africa">Afrique</option>
+              <option value="Asie-Pacifique" data-en="Asia Pacific">Asie-Pacifique</option>
+              <option value="Amérique latine et Caraïbes" data-en="Latin America and the Caribbean">Amérique latine et Caraïbes</option>
+            </select>
+          </div>
+        </div>
+        <div class="carte-monde" id="carte-monde"></div>
+        <div class="legende" id="legende-carte"></div>
+      </section>
+
+      <section class="carte fiche" id="fiche-pays">
+        <div class="nom-label" data-en="COUNTRY PROFILE">FICHE PAYS</div>
+        <h2 class="fiche-titre" id="fiche-titre">-</h2>
+        <p class="fiche-sous" id="fiche-sous">-</p>
+        <dl class="fiche-grille" id="fiche-grille"></dl>
+      </section>
+    </div>
+
+    <section class="carte">
+      <div class="carte-titre"><span data-en="All countries">Tous les pays</span> <span class="aide" data-en="(tap a header to sort, a row to open the profile)">(touchez un en-tête pour trier, une ligne pour ouvrir la fiche)</span></div>
+      <div class="tablewrap">
+        <table class="table table-pays">
+          <thead><tr>
+            <th data-tri="pays" data-en="Country">Pays</th><th data-tri="region" data-en="Region">Région</th><th data-tri="statut_qat">QAT</th>
+            <th data-tri="utilisateurs_actifs" class="num" data-en="Users">Utilisateurs</th><th data-tri="plans_a_jour_pct" class="num" data-en="Plans up to date">Plans à jour</th>
+            <th data-tri="ruptures_projetees" class="num" data-en="Stockouts">Ruptures</th><th data-tri="erreur_prevision_pct" class="num" data-en="Forecast error">Erreur prév.</th>
+            <th data-tri="integration" data-en="Integration">Intégration</th>
+          </tr></thead>
+          <tbody id="t-pays"></tbody>
+        </table>
+      </div>
+    </section>
+  </section>
+
+  <!-- ===================== ALERTES ===================== -->
+  <section class="page" id="alertes" role="tabpanel" hidden>
+    <div class="grille-haut">
+      <div class="carte bloc-nom">
+        <div class="nom-label" data-en="WEEKLY ALERTS">ALERTES DE LA SEMAINE</div>
+        <div class="nom-valeur" data-k="al.ouvertes">-</div>
+        <div class="nom-sous" data-en="open alerts in CHAI countries, from the QAT problem list">alertes ouvertes dans les pays de la CHAI, tirées de la liste des problèmes QAT</div>
+      </div>
+
+      <div class="carte compare">
+        <div class="carte-titre" data-en="Critical alerts">Alertes critiques</div>
+        <div class="compare-corps">
+          <div class="compare-valeurs">
+            <div><span class="cv-val" data-k="al.critiques_avant">-</span><div class="cv-l" data-en="Detected in November">Détectées en novembre</div></div>
+            <div><span class="cv-val" data-k="al.critiques_maintenant">-</span><div class="cv-l" data-en="Detected in December">Détectées en décembre</div></div>
+          </div>
+          <div class="delta" data-delta="al.critiques_delta" data-bon="bas"><span class="delta-fleche"></span><span class="delta-val">-</span></div>
+        </div>
+      </div>
+
+      <div class="carte compare">
+        <div class="carte-titre" data-en="Countries with an alert">Pays avec une alerte</div>
+        <div class="compare-corps">
+          <div class="compare-valeurs">
+            <div><span class="cv-val" data-k="al.pays">-</span><div class="cv-l" data-en="countries concerned">pays concernés</div></div>
+            <div><span class="cv-val" data-k="al.domaines">-</span><div class="cv-l" data-en="health areas">domaines de santé</div></div>
+          </div>
+          <div class="grand-pct"><span data-k="al.assignees_pct">-</span><small>%</small></div>
+        </div>
+        <div class="cv-l" data-en="Share of open alerts with a CHAI focal point">Part des alertes ouvertes avec un point focal CHAI</div>
+      </div>
+
+      <div class="carte visages" id="visages-alertes"></div>
+
+      <div class="carte">
+        <div class="carte-titre" data-en="Alerts by type">Alertes par type</div>
+        <div class="donut" id="donut-alertes"></div>
+      </div>
+      <div class="carte">
+        <div class="carte-titre" data-en="Alerts resolved">Alertes résolues</div>
+        <div class="jauge" id="jauge-resolues"></div>
+      </div>
+      <div class="carte">
+        <div class="carte-titre" data-en="Critical alerts already assigned">Alertes critiques déjà assignées</div>
+        <div class="jauge" id="jauge-critiques"></div>
+      </div>
+    </div>
+
+    <div class="grille-alertes">
+      <section class="carte">
+        <div class="carte-entete">
+          <div class="carte-titre" data-en="All alerts">Toutes les alertes</div>
+          <div class="choix">
+            <select class="select" id="filtre-criticite" aria-label="Criticité" data-en-aria-label="Severity"></select>
+            <select class="select" id="filtre-domaine" aria-label="Domaine" data-en-aria-label="Health area"></select>
+            <select class="select" id="filtre-statut-al" aria-label="Statut" data-en-aria-label="Status"></select>
+            <select class="select" id="filtre-pays-al" aria-label="Pays" data-en-aria-label="Country"></select>
+          </div>
+        </div>
+        <div class="tablewrap">
+          <table class="table">
+            <thead><tr>
+              <th data-en="No.">N°</th><th data-en="Severity">Criticité</th><th data-en="Country">Pays</th><th data-en="Health area">Domaine</th><th data-en="Product">Produit</th><th data-en="Problem">Problème</th><th data-en="Detected">Détectée</th><th data-en="Status">Statut</th>
+            </tr></thead>
+            <tbody id="t-alertes"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="carte resume-mail">
+        <div class="nom-label" data-en="WEEKLY DIGEST PREVIEW">APERÇU DU RÉSUMÉ HEBDOMADAIRE</div>
+        <p class="mail-entete"><b data-en="To:">À :</b> <span data-en="CHAI country teams">équipes pays CHAI</span><br><b data-en="Subject:">Objet :</b> <span id="mail-objet">-</span></p>
+        <div class="mail-corps">
+          <p data-en="Hello, here are the critical alerts to handle this week:">Bonjour, voici les alertes critiques à traiter cette semaine :</p>
+          <ul id="mail-liste"></ul>
+          <p class="aide" data-en="Each alert links to the matching screen in QAT. Sent every Monday.">Chaque alerte renvoie à l'écran correspondant dans QAT. Envoi chaque lundi.</p>
+        </div>
+      </section>
+    </div>
+    <p class="note-source" data-en="QAT already detects these problems (problem list, stock status, shipments) but shows them only inside the application. This tab shows the missing part: one consolidated view for all CHAI countries and a weekly email. Synthetic data.">QAT détecte déjà ces problèmes (liste des problèmes, statut des stocks, expéditions), mais les affiche seulement dans l'application. Cet onglet montre ce qui manque : une vue consolidée pour tous les pays de la CHAI et un envoi hebdomadaire par e-mail. Données fictives.</p>
+  </section>
+
+  <!-- ===================== PLATEFORME ===================== -->
+  <section class="page" id="plateforme" role="tabpanel" hidden>
+    <div class="grille-haut">
+      <div class="carte bloc-nom">
+        <div class="nom-label" data-en="QAT PLATFORM">PLATEFORME QAT</div>
+        <div class="nom-valeur petit">2026</div>
+        <div class="nom-sous" data-en="Kenya, Rwanda, Senegal, Ghana, Uganda">Kenya, Rwanda, Sénégal, Ghana, Ouganda</div>
+      </div>
+
+      <div class="carte compare">
+        <div class="carte-titre" data-en="Average plan review time">Délai moyen de revue d'un plan</div>
+        <div class="compare-corps">
+          <div class="compare-valeurs">
+            <div><span class="cv-val" data-k="plat.delai_revue_juin">-</span><span class="cv-u" data-en="d">j</span><div class="cv-l" data-en="June 2026">Juin 2026</div></div>
+            <div><span class="cv-val" data-k="plat.delai_revue_dec">-</span><span class="cv-u" data-en="d">j</span><div class="cv-l" data-en="December 2026">Décembre 2026</div></div>
+          </div>
+          <div class="delta" data-delta="plat.delai_delta" data-bon="bas" data-unite=" j" data-unite-en=" d"><span class="delta-fleche"></span><span class="delta-val">-</span></div>
+        </div>
+      </div>
+
+      <div class="carte compare">
+        <div class="carte-titre" data-en="Active users">Utilisateurs actifs</div>
+        <div class="compare-corps">
+          <div class="compare-valeurs">
+            <div><span class="cv-val" data-k="plat.utilisateurs_juin">-</span><div class="cv-l" data-en="June 2026">Juin 2026</div></div>
+            <div><span class="cv-val" data-k="plat.utilisateurs_dec">-</span><div class="cv-l" data-en="December 2026">Décembre 2026</div></div>
+          </div>
+          <div class="grand-pct"><span data-k="plat.evolution_pct" data-signe>-</span><small>%</small></div>
+        </div>
+      </div>
+
+      <div class="carte visages" id="visages-tickets"></div>
+
+      <div class="carte">
+        <div class="carte-titre" data-en="Tickets by language">Tickets par langue</div>
+        <div class="donut" id="donut-tickets"></div>
+      </div>
+      <div class="carte">
+        <div class="carte-titre" data-en="Plans up to date (December)">Plans à jour (décembre)</div>
+        <div class="jauge" id="jauge-plans-plat"></div>
+      </div>
+      <div class="carte">
+        <div class="carte-titre" data-en="Tickets a FAQ could have solved">Tickets évitables avec une FAQ</div>
+        <div class="jauge" id="jauge-faq"></div>
+      </div>
+    </div>
+
+    <div class="grille-bas">
+      <section class="carte">
+        <div class="carte-titre" data-en="Tickets by topic (FAQ or support)">Tickets par sujet (FAQ ou accompagnement)</div>
+        <div class="barres-empilees" id="empile-tickets"></div>
+      </section>
+      <section class="carte">
+        <div class="carte-titre" data-en="Active users by month">Utilisateurs actifs par mois</div>
+        <div class="graph" id="usage"></div>
+      </section>
+      <section class="carte">
+        <div class="carte-titre" data-en="Plans up to date by month">Plans à jour par mois</div>
+        <div class="graph" id="aire-plans"></div>
+      </section>
+    </div>
+
+    <section class="carte">
+      <div class="carte-titre"><span data-en="Proposed changes (only what QAT does not do yet)">Évolutions proposées (uniquement ce que QAT ne fait pas encore)</span> <span class="aide" data-en="(score = impact × countries ÷ effort)">(score = impact × pays concernés ÷ effort)</span></div>
+      <div class="tablewrap">
+        <table class="table">
+          <thead><tr>
+            <th data-en="No.">N°</th><th data-en="Proposed change">Évolution</th><th data-en="Area">Axe</th><th data-en="Builds on (in QAT)">S'appuie sur (dans QAT)</th><th class="num" data-en="Countries">Pays</th><th class="num">Impact</th><th class="num">Effort</th><th class="num">Score</th>
+          </tr></thead>
+          <tbody id="t-demandes"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="carte">
+      <div class="carte-titre" data-en="Integration with national systems">Intégration avec les systèmes nationaux</div>
+      <div class="tablewrap">
+        <table class="table">
+          <thead><tr>
+            <th data-en="Country">Pays</th><th data-en="Source system">Système source</th><th data-en="Status">Statut</th><th class="num" data-en="Manual entry (h/month)">Saisie manuelle (h/mois)</th>
+          </tr></thead>
+          <tbody id="t-integrations"></tbody>
+        </table>
+      </div>
+    </section>
+  </section>
+
+  <!-- ===================== PLAN (outil de suivi) ===================== -->
+  <section class="page" id="plan" role="tabpanel" hidden>
+    <div class="grille-plan">
+      <div class="carte bloc-nom">
+        <div class="nom-label" data-en="IMPROVEMENT PLAN">PLAN D'AMÉLIORATION</div>
+        <div class="nom-valeur petit"><span data-en="Day">Jour</span> <span id="plan-jour">-</span><small> / 90</small></div>
+        <div class="barre-temps" aria-hidden="true"><div id="plan-temps"></div></div>
+        <div class="nom-sous"><span data-en="Starts on">Début le</span> <input type="date" id="plan-debut" class="input-date" aria-label="Date de début du plan" data-en-aria-label="Plan start date"></div>
+      </div>
+      <div class="carte">
+        <div class="carte-titre" data-en="Average progress">Avancement moyen</div>
+        <div class="donut" id="donut-plan"></div>
+      </div>
+      <div class="carte visages" id="visages-plan"></div>
+    </div>
+
+    <section class="carte">
+      <div class="barre-outils">
+        <div class="outils-gauche">
+          <button class="btn btn-primaire" id="btn-nouvelle" data-en="+ New action">+ Nouvelle action</button>
+          <div class="bascule" role="group" aria-label="Vue" data-en-aria-label="View">
+            <button class="btn-vue" data-vue="kanban" aria-pressed="true">Kanban</button>
+            <button class="btn-vue" data-vue="tableau" aria-pressed="false" data-en="Table">Tableau</button>
+            <button class="btn-vue" data-vue="chrono" aria-pressed="false" data-en="Timeline">Chronologie</button>
+          </div>
+        </div>
+        <div class="outils-droite">
+          <input type="search" class="select" id="filtre-texte" placeholder="Rechercher…" data-en-placeholder="Search…" aria-label="Rechercher une action" data-en-aria-label="Search actions">
+          <select class="select" id="filtre-axe" aria-label="Filtrer par axe" data-en-aria-label="Filter by area"></select>
+          <select class="select" id="filtre-resp" aria-label="Filtrer par responsable" data-en-aria-label="Filter by owner"></select>
+        </div>
+      </div>
+
+      <div id="vue-kanban" class="kanban"></div>
+      <div id="vue-tableau" class="tablewrap" hidden>
+        <table class="table table-suivi">
+          <thead><tr>
+            <th data-en="No.">N°</th><th data-en="Action">Action</th><th data-en="Area">Axe</th><th data-en="Owner">Responsable</th><th data-en="Due">Échéance</th><th data-en="Priority">Priorité</th><th data-en="Status">Statut</th><th class="num" data-en="Progress">Avancement</th><th class="num" data-en="Comm.">Comm.</th>
+          </tr></thead>
+          <tbody id="t-suivi"></tbody>
+        </table>
+      </div>
+      <div id="vue-chrono" class="chrono" hidden></div>
+
+      <div class="barre-bas">
+        <span class="sauvegarde" id="etat-sauvegarde">-</span>
+        <div class="outils-droite">
+          <button class="btn" id="btn-export-csv" data-en="Export to CSV">Exporter en CSV</button>
+          <button class="btn" id="btn-export-json" data-en="Export backup">Exporter la sauvegarde</button>
+          <label class="btn" for="import-json" data-en="Import backup">Importer une sauvegarde</label>
+          <input type="file" id="import-json" accept="application/json,.json" hidden>
+          <button class="btn btn-danger" id="btn-reinit" data-en="Reset">Réinitialiser</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="carte">
+      <div class="carte-titre" data-en="Recent activity">Activité récente</div>
+      <ul class="activite" id="activite"></ul>
+    </section>
+
+    <section class="carte">
+      <div class="carte-titre" data-en="The four areas of the plan">Les quatre axes du plan</div>
+      <dl class="axes">
+        <div><dt data-en="Analytics">Analyse</dt><dd data-en="Global report access for CHAI teams, a CHAI portfolio view and a weekly alert digest.">Accès aux rapports globaux pour les équipes CHAI, vue portefeuille CHAI et résumé hebdomadaire des alertes.</dd></div>
+        <div><dt data-en="Integration">Intégration</dt><dd data-en="Standard DHIS2 connector to reduce manual data entry.">Connecteur DHIS2 standard pour réduire la saisie manuelle.</dd></div>
+        <div><dt data-en="Training">Formation</dt><dd data-en="Bilingual FAQ, certified learning path in French and a French-speaking user community.">FAQ bilingue, parcours certifiant en français et communauté d'utilisateurs francophones.</dd></div>
+        <div><dt data-en="Sustainability">Pérennité</dt><dd data-en="Usage indicators shared with the QMT and donors, and transparent prioritization of change requests.">Indicateurs d'usage partagés avec le QMT et les bailleurs, et priorisation transparente des évolutions.</dd></div>
+      </dl>
+    </section>
+  </section>
+
+  <!-- ===================== QAT ET PROPOSITIONS ===================== -->
+  <section class="page" id="ecarts" role="tabpanel" hidden>
+    <section class="carte">
+      <div class="carte-titre" data-en="What QAT already does and what we add">Ce que QAT fait déjà et ce que nous ajoutons</div>
+      <p class="aide" data-en="Comparison based on the QAT user guide and online documentation (consulted December 2026). Everything QAT already does has been removed from our proposals.">Comparaison faite à partir du guide utilisateur et de la documentation en ligne de QAT (consultés en décembre 2026). Tout ce que QAT fait déjà a été retiré de nos propositions.</p>
+      <div class="tablewrap">
+        <table class="table table-ecarts">
+          <thead><tr><th data-en="Need">Besoin</th><th data-en="Already in QAT">Déjà dans QAT</th><th data-en="What we add">Ce que nous ajoutons</th></tr></thead>
+          <tbody>
+            <tr><td data-en="Multi-country stock view">Vue des stocks multi-pays</td><td data-en="Global reports: stock status matrix and snapshot, consumption, shipments. Read-only “Supply Plan Viewer - Reports” role, which can be set to global scope.">Rapports globaux : matrice et instantané du statut des stocks, consommation, expéditions. Rôle en lecture seule « Supply Plan Viewer - Reports », qui peut avoir une portée globale.</td><td data-en="Get this access for CHAI teams and train them. Add a CHAI portfolio view: 37 countries, all health areas, QAT deployment status, map (Countries tab).">Obtenir cet accès pour les équipes CHAI et les former. Ajouter une vue portefeuille CHAI : 37 pays, tous les domaines, état de déploiement de QAT, carte (onglet Pays).</td></tr>
+            <tr><td data-en="Supply plan quality">Qualité des plans</td><td data-en="Supply plan scorecard: data quality and stock status, 90% target, by program, country or technical area.">Tableau de score des plans : qualité des données et statut des stocks, cible de 90 %, par programme, pays ou domaine technique.</td><td data-en="Use it as is; follow its trend over time for each CHAI country team.">L'utiliser tel quel ; suivre son évolution dans le temps pour chaque équipe pays CHAI.</td></tr>
+            <tr><td data-en="Problem detection">Détection des problèmes</td><td data-en="Problem list: missing data, late shipments, min/max breaches, severity, statuses and notes. Shipment suggestions. In-app alerts only (upload, version, ERP).">Liste des problèmes : données manquantes, expéditions en retard, seuils min/max dépassés, criticité, statuts et notes. Suggestions d'expédition. Alertes uniquement dans l'application (téléversement, version, ERP).</td><td class="ajout" data-en="Weekly email digest of critical alerts for all CHAI countries, with a focal point for each alert (Alerts tab).">Résumé hebdomadaire par e-mail des alertes critiques pour tous les pays de la CHAI, avec un point focal par alerte (onglet Alertes).</td></tr>
+            <tr><td data-en="National systems">Systèmes nationaux</td><td data-en="Integrated with ARTMIS and the Global Family Planning VAN; API and JSON export; other LMIS/HMIS case by case.">Intégration avec ARTMIS et le Global Family Planning VAN ; API et export JSON ; autres LMIS/HMIS au cas par cas.</td><td class="ajout" data-en="A standard, reusable DHIS2 connector.">Un connecteur DHIS2 standard et réutilisable.</td></tr>
+            <tr><td data-en="Platform use">Usage de la plateforme</td><td data-en="Roles, plan versions and review workflow. The guide describes no usage statistics.">Rôles, versions des plans et circuit de revue. Le guide ne décrit pas de statistiques d'usage.</td><td class="ajout" data-en="Usage indicators for the QMT and donors: active users, review times (Platform tab).">Indicateurs d'usage pour le QMT et les bailleurs : utilisateurs actifs, délais de revue (onglet Plateforme).</td></tr>
+            <tr><td data-en="Support and training">Support et formation</td><td data-en="Helpdesk with tickets (bugs, change requests, master data), downloadable manual, on-screen guidance, interface in French, English, Portuguese and Spanish.">Helpdesk avec tickets (bugs, demandes d'évolution, données de référence), manuel téléchargeable, aide à l'écran, interface en français, anglais, portugais et espagnol.</td><td class="ajout" data-en="A bilingual knowledge base built from recurring tickets, French-language training, and a public ranking of change requests.">Une base de connaissances bilingue tirée des tickets récurrents, des formations en français et un classement public des demandes d'évolution.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="carte">
+      <div class="carte-titre" data-en="Removed from our proposals because QAT already does it">Retiré de nos propositions car QAT le fait déjà</div>
+      <ul class="liste-retire">
+        <li data-en="Stock status matrix and supply plan report (projection, min/max, shipments)">Matrice de statut des stocks et rapport de plan d'approvisionnement (projection, min/max, expéditions)</li>
+        <li data-en="Forecast accuracy tracking: forecast error reports (WAPE) with a threshold per product">Suivi de la précision des prévisions : rapports d'erreur de prévision (WAPE) avec un seuil par produit</li>
+        <li data-en="Seasonality and forecasting models: Holt-Winters, ARIMA, monthly seasonality in trees, modeling over time, scenarios">Saisonnalité et modèles de prévision : Holt-Winters, ARIMA, saisonnalité mensuelle dans les arbres, modélisation dans le temps, scénarios</li>
+        <li data-en="Below-minimum detection and shipment suggestions (problem list)">Détection sous le minimum et suggestions d'expédition (liste des problèmes)</li>
+        <li data-en="PDF and CSV export of every report">Export PDF et CSV de tous les rapports</li>
+        <li data-en="Offline mode, French interface, plan review and versions">Mode hors ligne, interface en français, revue et versions des plans</li>
+        <li data-en="Expiries, inventory cost, inventory turns, budget and shipment costs">Péremptions, coût et rotation des stocks, budget et coûts des expéditions</li>
+      </ul>
+    </section>
+  </section>
+
+  <footer class="pied">
+    <div id="auteur-bloc" hidden>
+      <p class="pied-nom" id="auteur-nom"></p>
+      <p class="pied-role" id="auteur-role"></p>
+      <ul class="liens" id="auteur-liens"></ul>
+    </div>
+    <p class="pied-note"><button class="lien-donnees" id="btn-donnees-pied" type="button" data-en="Download all the data (CSV)">Télécharger toutes les données (CSV)</button></p>
+    <p class="pied-note" data-en="This mock-up shows how the QAT API can feed a platform built around the needs of CHAI teams. Independent mock-up with no official link to CHAI, the QAT Management Team or the Global Fund. QAT is an open-source forecasting and supply planning tool. The list of 37 countries comes from the CHAI website (December 2026). All indicators shown are synthetic and generated by a script. Base map: Natural Earth via world-atlas.">Cette maquette montre comment l'API de QAT peut alimenter une plateforme construite autour des besoins des équipes de la CHAI. Maquette indépendante, sans lien officiel avec la CHAI, le QAT Management Team ni le Fonds mondial. QAT est un outil open source de prévision et de planification des approvisionnements. La liste des 37 pays provient du site de la CHAI (décembre 2026). Tous les indicateurs affichés sont fictifs et générés par un script. Fond de carte : Natural Earth via world-atlas.</p>
+  </footer>
+</main>
+
+<!-- Fiche d'une action -->
+<dialog class="fiche-action" id="fiche-action" aria-labelledby="fa-titre">
+  <form method="dialog" class="fa-form" id="fa-form">
+    <div class="fa-entete">
+      <div>
+        <div class="nom-label" id="fa-id">-</div>
+        <h2 class="fa-titre" id="fa-titre">Action</h2>
+      </div>
+      <button type="button" class="btn-fermer" id="fa-fermer" aria-label="Fermer" data-en-aria-label="Close">×</button>
+    </div>
+
+    <label class="champ champ-large"><span data-en="Title">Intitulé</span><input type="text" id="fa-action" required maxlength="160"></label>
+    <div class="fa-grille">
+      <label class="champ"><span data-en="Area">Axe</span><select id="fa-axe"></select></label>
+      <label class="champ"><span data-en="Owner">Responsable</span><input type="text" id="fa-resp" list="liste-resp" maxlength="80"></label>
+      <label class="champ"><span data-en="Status">Statut</span><select id="fa-statut"></select></label>
+      <label class="champ"><span data-en="Priority">Priorité</span><select id="fa-priorite"></select></label>
+      <label class="champ"><span data-en="Start">Début</span><input type="date" id="fa-debut"></label>
+      <label class="champ"><span data-en="Due date">Échéance</span><input type="date" id="fa-fin"></label>
+    </div>
+    <label class="champ champ-large"><span><span data-en="Progress:">Avancement :</span> <b id="fa-av-val">0 %</b></span><input type="range" id="fa-avancement" min="0" max="100" step="5"></label>
+    <label class="champ champ-large"><span data-en="Target or deliverable">Cible ou livrable</span><input type="text" id="fa-cible" maxlength="160"></label>
+    <datalist id="liste-resp"></datalist>
+
+    <div class="fa-comms">
+      <div class="carte-titre" data-en="Comments and history">Commentaires et historique</div>
+      <ul class="comms" id="fa-comms"></ul>
+      <div class="comm-nouveau">
+        <input type="text" id="fa-auteur" class="select" placeholder="Votre nom" data-en-placeholder="Your name" maxlength="60" aria-label="Votre nom" data-en-aria-label="Your name">
+        <textarea id="fa-comm" rows="2" placeholder="Ajouter un commentaire, une décision, un point de blocage…" data-en-placeholder="Add a comment, a decision, a blocker…" aria-label="Nouveau commentaire" data-en-aria-label="New comment"></textarea>
+        <button type="button" class="btn btn-primaire" id="fa-ajout-comm" data-en="Add">Ajouter</button>
+      </div>
+    </div>
+
+    <div class="fa-pied">
+      <button type="button" class="btn btn-danger" id="fa-supprimer">Supprimer l'action</button>
+      <div>
+        <button type="button" class="btn" id="fa-annuler" data-en="Cancel">Annuler</button>
+        <button type="submit" class="btn btn-primaire" id="fa-enregistrer" data-en="Save">Enregistrer</button>
+      </div>
+    </div>
+  </form>
+</dialog>
+
+<!-- Téléchargement des données -->
+<dialog class="fiche-action panneau-donnees" id="panneau-donnees" aria-labelledby="pd-titre">
+  <div class="fa-form">
+    <div class="fa-entete">
+      <div>
+        <div class="nom-label" data-en="OPEN DATA">DONNÉES OUVERTES</div>
+        <h2 class="fa-titre" id="pd-titre" data-en="Download the data">Télécharger les données</h2>
+      </div>
+      <button type="button" class="btn-fermer" id="pd-fermer" aria-label="Fermer" data-en-aria-label="Close">×</button>
+    </div>
+    <p class="pd-intro" data-en="All the data behind this dashboard, in CSV format (UTF-8, comma-separated). Only the list of 37 CHAI countries is real; every indicator is synthetic and generated by the script in the GitHub repository. Free to reuse.">Toutes les données utilisées par ce tableau de bord, au format CSV (UTF-8, séparateur virgule). Seule la liste des 37 pays de la CHAI est réelle ; tous les indicateurs sont fictifs et générés par le script du dépôt GitHub. Réutilisation libre.</p>
+    <button type="button" class="btn btn-primaire pd-tout" id="pd-zip" data-en="Download everything (.zip)">Tout télécharger (.zip)</button>
+    <ul class="pd-liste" id="pd-liste"></ul>
+    <p class="pd-note" data-en="Tip: the 90-day plan tracker has its own exports (CSV and backup) in its tab.">Astuce : le suivi du plan 90 jours a ses propres exports (CSV et sauvegarde) dans son onglet.</p>
+  </div>
+</dialog>
+
+<div class="tip" id="tip" hidden></div>
+
+<script src="assets/d3.v7.min.js"></script>
+<script src="assets/topojson-client.min.js"></script>
+<script src="assets/config.js"></script>
+<script src="assets/i18n.js"></script>
+<script src="assets/donnees.js"></script>
+<script src="assets/suivi.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

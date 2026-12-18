@@ -1,0 +1,9 @@
+id_action,action,axe,debut_jour,fin_jour,responsable,statut,avancement,priorite,cible
+P-01,Écouter les utilisateurs et auditer le helpdesk,Pérennité,1,20,Technical Advisor QAT,Terminé,100,Haute,20 entretiens utilisateurs
+P-02,Classer les tickets récurrents,Formation,10,30,Équipe helpdesk QMT,Terminé,100,Moyenne,Top 10 des problèmes
+P-03,Publier une FAQ en français et en anglais,Formation,25,55,Technical Advisor QAT,En cours,60,Haute,30 % de tickets en moins
+P-04,Obtenir un accès « Viewer - Reports » global et former les équipes CHAI aux rapports globaux,Analyse,31,60,Programme Paludisme CHAI,En cours,45,Haute,Équipes de 5 pays formées
+P-05,Lancer le résumé hebdomadaire des alertes pour les équipes pays,Analyse,45,65,Développeurs QAT,À venir,0,Haute,Alertes critiques envoyées chaque lundi
+P-06,Former les nouveaux utilisateurs francophones,Formation,60,85,Technical Advisor QAT,À venir,0,Moyenne,40 utilisateurs certifiés
+P-07,Proposer au QMT une feuille de route DHIS2,Intégration,61,90,Technical Advisor QAT,Bloqué,10,Moyenne,Note validée par le QMT
+P-08,Publier les indicateurs d'usage trimestriels,Pérennité,75,90,Équipe données CHAI,À venir,0,Basse,Rapport aux bailleurs

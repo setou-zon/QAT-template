@@ -1,0 +1,38 @@
+iso,pays,region,langue,statut_qat,modules,utilisateurs_actifs,plans_a_jour_pct,ruptures_projetees,delai_revue_jours,erreur_prevision_pct,integration,utilisateurs_juin,plans_a_jour_juin_pct
+024,Angola,Afrique,Portugais,Pilote,Planification,8,68,1,18,30,Prévu,8,65
+204,Bénin,Afrique,Français,Pilote,Planification,10,56,0,24,20,Prévu,8,52
+854,Burkina Faso,Afrique,Français,Utilisé,Planification,39,56,0,30,21,En test,30,52
+120,Cameroun,Afrique,Français,Utilisé,Prévision + planification,37,77,1,14,7,Prévu,27,67
+384,Côte d'Ivoire,Afrique,Français,Utilisé,Prévision + planification,49,68,2,19,24,Prévu,43,54
+180,RD Congo,Afrique,Français,Utilisé,Prévision + planification,46,73,0,18,24,Connecté,42,60
+748,Eswatini,Afrique,Anglais,Utilisé,Prévision + planification,55,85,0,22,11,Connecté,52,83
+231,Éthiopie,Afrique,Anglais,Utilisé,Planification,30,88,0,11,8,Connecté,27,78
+288,Ghana,Afrique,Anglais,Utilisé,Prévision + planification,34,88,0,18,10,En test,31,62
+404,Kenya,Afrique,Anglais,Utilisé,Prévision + planification,43,78,1,15,13,Connecté,36,56
+426,Lesotho,Afrique,Anglais,Utilisé,Planification,27,91,0,26,16,Connecté,21,81
+430,Liberia,Afrique,Anglais,Utilisé,Prévision + planification,44,74,1,22,23,En test,37,63
+454,Malawi,Afrique,Anglais,Utilisé,Planification,49,62,1,23,13,En test,45,60
+466,Mali,Afrique,Français,Utilisé,Planification,47,61,2,13,20,Aucune,36,53
+508,Mozambique,Afrique,Portugais,Utilisé,Planification,36,80,0,15,6,Aucune,31,75
+566,Nigeria,Afrique,Anglais,Utilisé,Prévision + planification,13,89,2,22,8,En test,11,82
+646,Rwanda,Afrique,Anglais,Utilisé,Prévision + planification,23,100,0,12,6,En test,19,67
+686,Sénégal,Afrique,Français,Utilisé,Prévision + planification,23,71,0,18,20,Prévu,11,71
+694,Sierra Leone,Afrique,Anglais,Utilisé,Prévision + planification,34,86,0,10,14,En test,27,81
+710,Afrique du Sud,Afrique,Anglais,Non utilisé,,,,,,,Aucune,,
+834,Tanzanie,Afrique,Anglais,Utilisé,Planification,39,73,0,11,23,Prévu,35,68
+800,Ouganda,Afrique,Anglais,Utilisé,Prévision + planification,37,88,2,14,17,Connecté,34,62
+894,Zambie,Afrique,Anglais,Utilisé,Planification,44,90,1,16,9,En test,37,78
+716,Zimbabwe,Afrique,Anglais,Utilisé,Prévision + planification,38,76,0,21,11,Aucune,31,74
+116,Cambodge,Asie-Pacifique,Anglais,Pilote,Planification,10,42,1,38,19,Aucune,7,35
+156,Chine,Asie-Pacifique,Anglais,Non utilisé,,,,,,,Aucune,,
+356,Inde,Asie-Pacifique,Anglais,Non utilisé,,,,,,,Aucune,,
+360,Indonésie,Asie-Pacifique,Anglais,Utilisé,Prévision + planification,29,90,0,9,15,Connecté,26,86
+418,Laos,Asie-Pacifique,Anglais,Pilote,Planification,6,50,2,31,19,Prévu,4,42
+104,Myanmar,Asie-Pacifique,Anglais,Utilisé,Prévision + planification,31,90,1,11,13,Aucune,29,77
+598,Papouasie-Nouvelle-Guinée,Asie-Pacifique,Anglais,Pilote,Planification,11,65,0,40,20,En test,9,56
+704,Viêt Nam,Asie-Pacifique,Anglais,Pilote,Planification,10,40,1,22,24,Prévu,8,35
+214,République dominicaine,Amérique latine et Caraïbes,Espagnol,Pilote,Planification,4,45,0,31,14,Prévu,4,37
+320,Guatemala,Amérique latine et Caraïbes,Espagnol,Pilote,Planification,8,55,0,35,29,Prévu,6,50
+332,Haïti,Amérique latine et Caraïbes,Français,Utilisé,Prévision + planification,26,60,0,9,21,En test,22,45
+340,Honduras,Amérique latine et Caraïbes,Espagnol,Pilote,Planification,4,61,0,31,21,Aucune,4,59
+591,Panama,Amérique latine et Caraïbes,Espagnol,Non utilisé,,,,,,,Aucune,,

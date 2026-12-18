@@ -1,0 +1,18 @@
+id_expedition,pays,produit,date_prevue,quantite,statut,bailleur
+EXP-004,Rwanda,TDR paludisme,2027-01-12,250000,Planifiée,PMI
+EXP-016,Kenya,TDR paludisme,2027-02-15,800000,Retardée,Fonds mondial
+EXP-005,Rwanda,Artésunate inj. 60 mg,2027-03-05,400000,Planifiée,Gouvernement
+EXP-017,Ouganda,Artésunate inj. 60 mg,2027-03-20,120000,Retardée,PMI
+EXP-010,Ghana,Artésunate inj. 60 mg,2027-04-12,50000,Commandée,Fonds mondial
+EXP-011,Ghana,SP+AQ (CPS),2027-05-05,800000,Planifiée,Fonds mondial
+EXP-003,Kenya,SP+AQ (CPS),2027-05-12,250000,Retardée,Fonds mondial
+EXP-007,Sénégal,Artésunate inj. 60 mg,2027-05-20,250000,Planifiée,PMI
+EXP-006,Rwanda,MILDA,2027-05-28,600000,Planifiée,Fonds mondial
+EXP-014,Ouganda,TDR paludisme,2027-05-28,50000,Expédiée,Gouvernement
+EXP-009,Sénégal,AL 20/120 (6x4),2027-06-12,400000,Planifiée,Fonds mondial
+EXP-012,Ghana,MILDA,2027-07-05,1200000,Planifiée,Fonds mondial
+EXP-013,Ouganda,AL 20/120 (6x4),2027-07-15,400000,Expédiée,Fonds mondial
+EXP-002,Kenya,TDR paludisme,2027-07-20,400000,Commandée,Gouvernement
+EXP-001,Kenya,MILDA,2027-08-12,300000,Retardée,Gouvernement
+EXP-008,Sénégal,TDR paludisme,2027-09-15,250000,Planifiée,Fonds mondial
+EXP-015,Ouganda,SP+AQ (CPS),2027-09-20,800000,Expédiée,Fonds mondial
